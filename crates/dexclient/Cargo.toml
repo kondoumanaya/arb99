@@ -1,0 +1,10 @@
+[package]
+name = "arb99-dexclient"
+version = "0.1.0"
+edition = "2021"
+description = "dexclient module for arb99"
+license = "MIT"
+
+[dependencies]
+arb99-common = { path = "../common" }
+arb99-dataplane = { path = "../dataplane" }

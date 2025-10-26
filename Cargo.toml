@@ -1,0 +1,18 @@
+[workspace]
+members = [
+  "crates/common","crates/dataplane","crates/dexclient",
+  "crates/orchestrator","crates/exec","crates/admin","crates/predict",
+  "bin/arb","bin/rlb","bin/burn_in"
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+opt-level = 3
+debug = 0
+

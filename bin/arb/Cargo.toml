@@ -1,0 +1,9 @@
+[package]
+name = "arb99-arb"
+version = "0.1.0"
+edition = "2021"
+description = "arb binary for arb99"
+license = "MIT"
+
+[dependencies]
+arb99-common = { path = "../../crates/common" }

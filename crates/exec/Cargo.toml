@@ -1,0 +1,8 @@
+[package]
+name = "arb99-exec"
+version = "0.1.0"
+edition = "2021"
+description = "exec module for arb99"
+license = "MIT"
+[dependencies]
+arb99-common = { path = "../common" }

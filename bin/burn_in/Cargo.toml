@@ -1,0 +1,9 @@
+[package]
+name = "arb99-burn_in"
+version = "0.1.0"
+edition = "2021"
+description = "burn_in binary for arb99"
+license = "MIT"
+
+[dependencies]
+arb99-common = { path = "../../crates/common" }

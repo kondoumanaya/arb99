@@ -1,0 +1,9 @@
+[package]
+name = "arb99-dataplane"
+version = "0.1.0"
+edition = "2021"
+description = "dataplane module for arb99"
+license = "MIT"
+
+[dependencies]
+arb99-common = { path = "../common" }

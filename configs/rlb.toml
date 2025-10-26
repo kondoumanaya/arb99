@@ -1,0 +1,14 @@
+# Rate Limit Broker Configuration
+
+[server]
+host = "127.0.0.1"
+port = 8080
+
+[rate_limit]
+default_capacity = 100
+default_refill_rate = 10
+cooldown_seconds = 15
+
+[endpoints.jupiter]
+capacity = 50
+refill_rate = 5

@@ -1,0 +1,46 @@
+# arb99 Configuration File
+
+[latency]
+time_diff_gate_ms = 250
+dex_timeout_ms = 500
+cycle_ms = 1000
+
+[jupiter]
+ttl_ms = 300
+singleflight = true
+http2_keepalive = true
+
+[jupiter.params]
+onlyDirectRoutes = true
+slippageBps = 30
+maxAccounts = 32
+
+[concurrency]
+min = 2
+max = 8
+start = 6
+
+[rate_limit]
+cooldown_seconds = 15
+halve_on_first_429 = true
+step_up_zero_429_window_s = 30
+
+[fx]
+adopt_threshold_bp = 10
+max_age_ms = 1000
+priority = ["bybit", "binance", "missing"]
+
+[prediction]
+enabled = false
+theta_enter_bp = 8
+min_qfill = 0.5
+min_route_health = 0.75
+
+[risk]
+live_max_notional_usd = 50000
+live_max_parallel = 4
+price_corridor_bp = 50
+
+[mode]
+default = "monitoring"
+paper_trading = true

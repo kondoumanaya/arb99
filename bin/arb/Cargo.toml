@@ -7,3 +7,14 @@ license = "MIT"
 
 [dependencies]
 arb99-common = { path = "../../crates/common" }
+arb99-dataplane = { path = "../../crates/dataplane" }
+arb99-dexclient = { path = "../../crates/dexclient" }
+arb99-orchestrator = { path = "../../crates/orchestrator" }
+arb99-predict = { path = "../../crates/predict" }
+arb99-exec = { path = "../../crates/exec" }
+arb99-admin = { path = "../../crates/admin" }
+tokio = { version = "1.35", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+toml = "0.8"
+serde = { version = "1.0", features = ["derive"] }
